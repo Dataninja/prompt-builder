@@ -179,7 +179,7 @@ const ICONE = ["data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAKAAAACgCAYAAACLz2
 const DATI = [
 {
   id:"ruolo", breve:"Ruolo", nome:"Specifica il ruolo", etichetta:"Ruolo",
-  hint:"Chi siete, che ruolo ricoprite, anche quanti anni avete.",
+  hint:"Chi siete e che ruolo ricoprite.",
   ph:"Sono un'insegnante di italiano e storia in un istituto tecnico. La classe è una seconda di 24 studenti fra i 15 e i 16 anni, abituati a lavorare in gruppo ma poco allenati alla lettura di testi lunghi."
 },
 {
@@ -198,7 +198,7 @@ const DATI = [
   ph:"Massimo 500 parole in italiano, con un elenco puntato per ogni articolo. Linguaggio adatto a ragazzi di 15 anni, nessun termine tecnico senza spiegazione. Non aggiungere esercizi di verifica e non usare emoji."
 }];
 
-const CHIAVE = "otb-prompt-generator-v1";
+const CHIAVE = "otb-prompt-builder-v1";
 let stato = {passo:0, testi:{}};
 try{ const s = localStorage.getItem(CHIAVE); if(s){ const p = JSON.parse(s); if(p && p.testi) stato = Object.assign(stato, p); } }catch(e){}
 function salva(){ try{ localStorage.setItem(CHIAVE, JSON.stringify(stato)); }catch(e){} }
